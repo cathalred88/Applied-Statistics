@@ -1,1 +1,2 @@
-example text here 
+numpy
+jupyter
