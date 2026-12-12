@@ -1,3 +1,6 @@
 numpy
 jupyter
 matplotlib
+scipy
+pandas
+seaborn
