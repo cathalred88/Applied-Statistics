@@ -1,11 +1,12 @@
 # Applied Statistics Assessment
 This repository contains my submission for the Applied Statistics Winter 26/27 assessment. The Jupyter notebook explores the classic Iris dataset using descriptive statistics, data visualisation, correlation analysis, t-tests, and one-way ANOVA.
 
-The assessment is primarily implemented in [`problems.ipynb`](problems.ipynb). The repository uses the local[`irisdataset.txt`](irisdataset.txt) data file so that the notebook can run without a network connection.
+The assessment is primarily implemented in [`problems.ipynb`](problems.ipynb). The repository uses the local [`Iris dataset`](data/irisdataset.txt) so that the notebook can run without a network connection.
 
 ## Repository contents
 - `problems.ipynb` - the assessment notebook containing Problems 1-4
-- `irisdataset.txt` - the Iris dataset used by the notebook
+- `data/irisdataset.txt` - the Iris dataset used by the notebook
+- `img/` - plots saved when the notebook is run
 - `requirements.txt` - the Python packages needed to run the notebook
 - `AGENTS.md` - guidance for using AI coding tools responsibly with this assessment
 - `.gitignore` - files and folders that Git should not track
@@ -60,7 +61,7 @@ From the repository root, start Jupyter Notebook:
 jupyter notebook problems.ipynb
 ```
 
-For a clean run, restart the kernel and execute all cells in order from the top of the notebook.  The notebook reads `irisdataset.txt` relative to the repository root, so keep the file in the root unless the notebook path is updated accordingly.
+For a clean run, restart the kernel and execute all cells in order from the top of the notebook. The notebook reads `data/irisdataset.txt` relative to the repository root, so keep the file in the `data/` folder unless the notebook path is updated accordingly.
 
 ## Data
 The Iris dataset contains 150 observations of three species: `setosa`, `versicolor`, and `virginica`. It includes sepal length, sepal width, petal length, and petal width measurements.
